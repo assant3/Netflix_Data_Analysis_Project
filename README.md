@@ -26,8 +26,8 @@ Netflix's catalogue has grown and changed a lot over the years. This project cle
 - Jupyter Notebook
 
 **Files in this repository**
-- `Python Netflix Data Project.ipynb` - full analysis with code, outputs and charts
-- `Netflix Dataset.csv` - raw data
+- `Python_Netflix_Data_Project.ipynb` - full analysis with code, outputs and charts
+- `Netflix_Dataset.csv` - raw data
 
 
 
