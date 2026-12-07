@@ -128,6 +128,6 @@ These are suggestions based only on the catalogue data in this project:
 ## References
 
 - [Netflix titles dataset](https://drive.google.com/file/d/1onnnjpo8ZHiI_aJ_2yxXwu32ZilC9s1M/view)
-- [pandas documentation](https://pandas.pydata.org/docs/)
-- [matplotlib documentation](https://matplotlib.org/stable/)
-- [seaborn documentation](https://seaborn.pydata.org/)
+- [Pandas documentation](https://pandas.pydata.org/docs/)
+- [Matplotlib documentation](https://matplotlib.org/stable/)
+- [Seaborn documentation](https://seaborn.pydata.org/)
